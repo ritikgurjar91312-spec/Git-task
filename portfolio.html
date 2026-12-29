@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        /* Navbar */
+        nav {
+            background: #172554;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home Section */
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding: 50px 10%;
+        }
+
+        .home-content h1 {
+            font-size: 45px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .home-content h3 {
+            color: #0284c7;
+            margin-bottom: 15px;
+        }
+
+        .home-content p {
+            line-height: 1.7;
+            color: #555;
+            max-width: 500px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            margin-top: 20px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #172554;
+        }
+
+        .profile {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background: #dbeafe;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 80px;
+            border: 6px solid #0284c7;
+        }
+
+        /* Common Section */
+        section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: #172554;
+            margin-bottom: 30px;
+        }
+
+        /* About */
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: white;
+            padding: 18px 30px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px #ddd;
+            color: #172554;
+            font-weight: bold;
+        }
+
+        /* Projects */
+        .projects-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .project-card h3 {
+            color: #0284c7;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Contact */
+        .contact p {
+            margin: 12px;
+            color: #555;
+        }
+
+        /* Footer */
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .home-content h1 {
+                font-size: 32px;
+            }
+
+            .profile {
+                width: 180px;
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>My Portfolio</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <div class="home" id="home">
+
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Ritik Gurjar</h1>
+            <h3>Python Developer | BCA Student</h3>
+
+            <p>
+                I am a passionate BCA student interested in
+                Python programming, software development
+                and Artificial Intelligence.
+                I love learning new technologies and
+                improving my coding skills.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="profile">
+            👨‍💻
+        </div>
+
+    </div>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+
+        <p>
+            My name is Ritik Gurjar. I am currently pursuing
+            BCA 2nd year from Sant Singaji Institute of
+            Science & Management, Sandalpur.
+
+            I have knowledge of Java, Python, HTML and CSS.
+            My goal is to become a skilled Python Developer
+            and build a career in Artificial Intelligence.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">NumPy</div>
+            <div class="skill">Pandas</div>
+            <div class="skill">OOPs</div>
+            <div class="skill">DSA</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Personal Expense Tracker</h3>
+
+                <p>
+                    A Python and Streamlit based application
+                    to manage and analyze daily expenses.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A personal responsive website created
+                    using HTML and CSS to showcase my
+                    skills and profile.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: your-email@example.com</p>
+
+        <p>
+            LinkedIn:
+            linkedin.com/in/ritik-gurjar-652871379
+        </p>
+
+        <p>
+            GitHub:
+            github.com/ritikgurjar91312-spec
+        </p>
+
+        <a href="https://github.com/ritikgurjar91312-spec"
+           class="btn" target="_blank">
+            Visit GitHub
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Ritik Gurjar | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
